@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SALTWIND — a pirate game of wind, cargo and cannon fire</title>
+<style>
+  html, body {
+    margin: 0;
+    padding: 0;
+    height: 100%;
+    overflow: hidden;
+    background: #0a3542;
+  }
+  #game {
+    display: block;
+    width: 100vw;
+    height: 100vh;
+    cursor: crosshair;
+  }
+  #selftest {
+    position: absolute;
+    left: -9999px;
+    top: -9999px;
+    font-size: 1px;
+  }
+</style>
+</head>
+<body>
+<canvas id="game"></canvas>
+<div id="selftest"></div>
+<script type="module">
+  import { boot } from './src/main.js';
+  boot();
+</script>
+</body>
+</html>
